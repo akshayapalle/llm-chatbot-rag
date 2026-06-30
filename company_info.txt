@@ -1,0 +1,17 @@
+Company Name: NovaTech Solutions
+Founded: 2021
+Founder: Ravi Mehta
+Headquarters: Hyderabad, India
+
+NovaTech Solutions is a fictional AI startup that builds custom chatbots for small businesses. 
+The company has 35 employees and recently raised $2 million in seed funding from BlueOrbit Ventures.
+
+Products:
+1. NovaChat - A customer support chatbot builder for e-commerce websites.
+2. NovaDocs - A document search assistant that helps companies search internal PDFs using natural language.
+3. NovaVoice - A voice assistant for restaurant order taking.
+
+NovaTech's main office is located in HITEC City, Hyderabad. The company's CEO is Ravi Mehta, 
+and the CTO is Ananya Reddy, who previously worked at Microsoft.
+
+The company's mission is to make AI accessible to small businesses across India at affordable pricing.
